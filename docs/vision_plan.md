@@ -2,7 +2,7 @@
 
 - The program will also collect labor reports to calculate how much labor is being spent in a set period based on similar reports.
 
-- The target user is the general manager of Arby's who use the data collection system that they use in the store (Needs the name of the software they use.)
+- The target user is the general manager of Arby's who use the data collection system Genuis Back Office - Home Run Restaurant Group
 
 - The timeline is ideally before winter break is over, however more time can be used.
 
